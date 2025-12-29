@@ -1,0 +1,16 @@
+Público Alvo:
+Desenvolvi a Pokédex Expandida pensando especialmente nos jovens treinadores Pokémon entre 7 e 18 anos que, como meu irmão, sonham em ter todas as ferramentas de um verdadeiro mestre Pokémon em um só lugar. Este aplicativo vai muito além de uma simples enciclopédia digital - é um companheiro interativo que cresce junto com o usuário, adaptando-se desde os primeiros passos de uma criança de 7 anos descobrindo seu Pokémon favorito até as fixações mais complexas que um adolescente de 18 anos pode desejar.
+
+Justificativa:
+A motivação para criar este projeto veio da vontade de oferecer uma experiência completa e educativa sobre o universo Pokémon. Enquanto apps convencionais se limitam a listar informações, nossa Pokédex Expandida transforma o aprendizado em diversão através de quizzes dinâmicos, simulador de batalhas, sistema de coleção, gerador de times, acesso a regiões da franquia com todo o progresso, relatórios recentes, salvos dentro da prórpia conta editável. Tudo isso foi pensado para presentear meu irmão com algo único, mas acabou se tornando uma ferramenta valiosa para todos os jovens fãs.
+
+Diferencial:
+O que realmente diferencia esta Pokédex são seus recursos cuidadosamente elaborados. A cada minuto, um novo Pokémon aparece na tela inicial em Menu na home Screen, mantendo a curiosidade sempre aguçada. O sistema de batalha não apenas diverte, mas ensina relações entre tipos de maneira intuitiva. Os mapas interativos transportam o usuário para cidades de regiões clássicas, enquanto o team builder permite criar combinações estratégicas como um verdadeiro líder de ginásio. Para os colecionadores, há um sistema completo que registra desde Pokémon "vistos" até os "capturados", com marcadores para os favoritos, e claro, após examinar, batalhar ou avistar um pokemon, aparecerá na home screen em "pokemon recentes:".
+Logo, um app com um deisgn e organização que facilita o uso de forma funcional e integrado aos  jovens fãs.
+
+Vale ressaltar que a funcionalidades como quizzes dinâmicos, simulador de batalhas, sistema de coleção, gerador de times, acesso a regiões da franquia com todo o progresso, relatórios recentes, salvos dentro da prórpia conta editável. Além é claro, da função de "Pokedex" que permite pesquisar um pokemon pelo nome, tipo ou id e obter uma imagem, nome, e o tipo dele.
+
+
+Desabafo:
+Desenvolvi este projeto ao longo de 10 dias intensos, dedicando pelo menos 2 horas diárias para combinar o melhor dos tutoriais online, repositórios abertos do git hub e códigos adaptados/reutilizados de outros projetos, sempre com o cuidado de manter uma interface simples o suficiente para crianças de 7 anos, mas rica o bastante para engajar adolescentes. O resultado é mais que um app: é um diário de aventuras Pokémon, um álbum de coleções digital, tudo integrado em uma experiência que evolui junto com seu treinador. E o melhor: feito com carinho por um Fã da franquia e principalmente, eu, um irmão mais velho que entende exatamente o que um fã de Pokémon deseja.
+Porque todo grande treinador merece a melhor Pokédex possível.
